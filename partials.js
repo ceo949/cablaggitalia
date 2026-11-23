@@ -101,13 +101,13 @@
       since:"Since 1978 · wiring harness production,<br/>repair &amp; restoration",
       copy:"© 1978 — 2026 Nuova Elettronica S.r.l. · VAT and R.E.A. in",
       legLink:"Legal notes",
-      spec:[["riparazione-cablaggi.html","Harness repair"],["restauro-cablaggi-auto-moto-epoca.html","Vintage car & motorcycle wiring restoration"],["cablaggi-macchine-automatiche.html","Automatic machine harnesses"],["cablaggi-industriali.html","Industrial harnesses"],["cablaggi-torino.html","Harnesses in Turin"]]
+      spec:[["riparazione-cablaggi.html","Harness repair"],["restauro-cablaggi-auto-moto-epoca.html","Vintage car & motorcycle wiring restoration"],["cablaggi-macchine-automatiche.html","Automatic machine harnesses"],["cablaggi-industriali.html","Industrial harnesses"],["cablaggi-torino.html","Harnesses in Turin"],["https://wirebench.it/en/?da=cablaggitalia","WireBench — classic harnesses & handbook"]]
     } : {
       nav:"Navigazione", contacts:"Contatti diretti", legal:"Legale",
       since:"Dal 1978 · produzione, riparazione<br/>e restauro cablaggi",
       copy:"© 1978 — 2026 Nuova Elettronica S.r.l. · P. IVA 12220630011 · R.E.A. TO-1273965 ·",
       legLink:"Note legali",
-      spec:[["riparazione-cablaggi.html","Riparazione cablaggi"],["restauro-cablaggi-auto-moto-epoca.html","Restauro cablaggi auto e moto d'epoca"],["cablaggi-macchine-automatiche.html","Cablaggi macchine automatiche"],["cablaggi-industriali.html","Cablaggi industriali conto terzi"],["cablaggi-torino.html","Cablaggi a Torino"]]
+      spec:[["riparazione-cablaggi.html","Riparazione cablaggi"],["restauro-cablaggi-auto-moto-epoca.html","Restauro cablaggi auto e moto d'epoca"],["cablaggi-macchine-automatiche.html","Cablaggi macchine automatiche"],["cablaggi-industriali.html","Cablaggi industriali conto terzi"],["cablaggi-torino.html","Cablaggi a Torino"],["https://wirebench.it/?da=cablaggitalia","WireBench — cablaggi d'epoca e guida del cablatore"]]
     };
     footer.innerHTML = `
       <div class="wrap">

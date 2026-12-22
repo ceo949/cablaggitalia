@@ -120,6 +120,7 @@
         <div class="col">
           <h4>${t.nav}</h4>
           ${NAV.map(n=>`<a href="${n.href}">${n.label}</a>`).join("")}
+          <a href="clienti.html">${lang==='en'?'Clients':'Clienti'}</a>
         </div>
         <div class="col">
           <h4>${t.contacts}</h4>

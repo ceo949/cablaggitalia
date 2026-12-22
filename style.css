@@ -54,7 +54,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .mark .wm{font-family:var(--display);font-style:italic;font-weight:500;font-size:19px;letter-spacing:-.005em;font-variation-settings:"opsz" 40;line-height:1}
 .mark .wm small{display:block;font-family:var(--mono);font-size:9px;color:var(--ink-dim);letter-spacing:.22em;text-transform:uppercase;font-style:normal;font-weight:400;margin-top:4px}
 
-.nav{display:flex;gap:26px;justify-content:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);flex-wrap:wrap}
+.nav{display:flex;gap:4px 20px;justify-content:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--ink-soft);flex-wrap:wrap}
 .nav a{position:relative;padding:6px 0;transition:color .3s}
 .nav a .num{color:var(--ink-faint);margin-right:6px}
 .nav a:hover,.nav a.active{color:var(--ink)}

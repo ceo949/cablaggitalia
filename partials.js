@@ -14,7 +14,8 @@
     { id:"certificazioni",label:"Certificazioni", href:"certificazioni.html", num:"05" },
     { id:"processo",      label:"Processo",       href:"processo.html",       num:"06" },
     { id:"sostenibilita", label:"Sostenibilità",  href:"sostenibilita.html",  num:"07" },
-    { id:"contatti",      label:"Contatti",       href:"contatti.html",       num:"08" }
+    { id:"clienti",       label:"Clienti",        href:"clienti.html",        num:"08" },
+    { id:"contatti",      label:"Contatti",       href:"contatti.html",       num:"09" }
   ];
   const NAV_EN = [
     { id:"home",          label:"Home",           href:"/",          num:"00" },
@@ -25,7 +26,8 @@
     { id:"certificazioni",label:"Certifications", href:"certificazioni.html", num:"05" },
     { id:"processo",      label:"Process",        href:"processo.html",       num:"06" },
     { id:"sostenibilita", label:"Sustainability", href:"sostenibilita.html",  num:"07" },
-    { id:"contatti",      label:"Contact",        href:"contatti.html",       num:"08" }
+    { id:"clienti",       label:"Clients",        href:"clienti.html",        num:"08" },
+    { id:"contatti",      label:"Contact",        href:"contatti.html",       num:"09" }
   ];
 
   let lang = localStorage.getItem("ne-lang") || "it";
@@ -120,7 +122,6 @@
         <div class="col">
           <h4>${t.nav}</h4>
           ${NAV.map(n=>`<a href="${n.href}">${n.label}</a>`).join("")}
-          <a href="clienti.html">${lang==='en'?'Clients':'Clienti'}</a>
         </div>
         <div class="col">
           <h4>${t.contacts}</h4>
